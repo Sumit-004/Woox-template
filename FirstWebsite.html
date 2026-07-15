@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300..900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Darker Grotesque", sans-serif;
+        }
+
+        .topInfo {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            background-color: rgb(63, 63, 63);
+            color: white;
+            font-size: 18px;
+        }
+
+        .topInfo div {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 50px;
+            font-weight: bold;
+            color: #126919;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+        }
+
+        nav ul {
+            font-size: 25px;
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .navIcons {
+            display: flex;
+            font-size: 20px;
+            gap: 20px;
+        }
+
+        /* heroSection */
+        .heroSection {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 50px 120px;
+            background-color: #EFEFEF;
+        }
+
+        .heroSection .image img {
+            width: 500px;
+        }
+
+        .heroSection .text {
+            width: 50%;
+            text-align: center;
+        }
+
+        .heroSection .text h1 {
+            font-size: 45px;
+            /* margin-bottom: 20px; */
+        }
+
+        .heroSection .text h2 {
+            font-size: 28px;
+        }
+
+        .heroSection .text p {
+            margin-top: 10px;
+            font-size: 20px;
+        }
+
+        .categoryText {
+            text-align: center;
+            padding: 50px 300px;
+        }
+
+        .categoryText h1 {
+            font-size: 40px;
+        }
+
+        .categoryText h3 {
+            font-size: 30px;
+        }
+
+        .categoryText p {
+            font-size: 20px;
+        }
+
+
+        .productText {
+            text-align: center;
+            padding: 50px 300px;
+        }
+
+        .productText h1 {
+            font-size: 40px;
+        }
+
+        .productText h3 {
+            font-size: 30px;
+        }
+
+        .productText p {
+            font-size: 20px;
+        }
+
+
+        .cardCategories {
+            display: flex;
+            justify-content: space-evenly;
+            padding: 0 120px;
+        }
+
+        .cardCategories img {
+            width: 350px;
+            border: 1px solid #ccc;
+            border-radius: 50%;
+        }
+
+        .cardCategories div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .cardCategories span {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .cardCategories button {
+            padding: 10px 20px;
+            font-size: 18px;
+            background-color: #126919;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+
+        /* Product Section */
+        .productSection {
+            margin: 50px 0px;
+            background-color: #EFEFEF;
+        }
+
+        .cardsContainer {
+            display: flex;
+            justify-content: space-evenly;
+            padding: 30px 0px;
+        }
+
+        .card {
+            height: 450px;
+            width: 350px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            border: 1px solid #ccc;
+        }
+
+        .card .rating {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .card .rating div {
+            color: rgb(215, 215, 47);
+        }
+
+        .cardDetails {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 12px;
+        }
+
+        footer {
+            background-color: rgb(47, 45, 45);
+            color: white;
+            padding: 10px 200px;
+
+        }
+
+        footer h1 {
+            font-size: 35px;
+        }
+
+        footer ul {
+            font-size: 20px;
+        }
+
+        .footerContainer {
+            padding: 30px 0px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            border-bottom: 1px solid gray;
+        }
+
+        .footerContainer ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .footerContainer i {
+            margin-right: 10px;
+        }
+
+
+        .footerContainer h1 {
+            border-bottom: 1px solid gray;
+            padding-bottom: 10px;
+        }
+
+        .footerSubscribe {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0px;
+        }
+
+        .footerSubscribe .icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footerSubscribe span {
+            width: 40px;
+            height: 40px;
+            border: 1px solid gray;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .footerSubscribe i {
+            font-size: 25px;
+        }
+
+        .subscribe {
+            display: flex;
+
+        }
+
+        .subscribe input {
+            padding: 10px;
+            border: none;
+            border-radius: 5px 0px 0px 5px;
+            width: 220px;
+        }
+
+        .subscribe button {
+            padding: 10px 15px;
+            font-size: 20px;
+            background-color: #145c1a;
+            color: white;
+            border: none;
+            border-radius: 0px 5px 5px 0px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="topInfo">
+        <div>
+            <i class="fa-regular fa-envelope"></i>
+            <span>info@xyz.com</span>
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 1234567890</span>
+        </div>
+        <div>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo">
+            SnapShop
+        </div>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Shop</li>
+            <li>Contact</li>
+        </ul>
+        <div class="navIcons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <div class="heroSection">
+        <div class="text">
+            <h1>Welcome to our website</h1>
+            <h2>Discover our amazing products and enjoy shopping with us!</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloremque illum
+                veritatis veniam corrupti, impedit exercitationem quo sit ut sequi quos quaerat a dignissimos repellat
+                officiis sunt, aut quibusdam facere neque.</p>
+        </div>
+        <div class="image">
+            <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/banner_img_01.jpg" alt="Welcome Image">
+        </div>
+    </div>
+
+    <div class="categoryText">
+        <h1>Categories of The Month</h1>
+        <h3>Discover our latest categories and exclusive deals!</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum nostrum facilis aliquid saepe dolores
+            eveniet ab, velit quos porro error assumenda, sit amet consectetur adipisicing eli</p>
+    </div>
+    <div class="cardCategories">
+        <div>
+            <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/category_img_01.jpg" alt="">
+            <span>Watches</span>
+            <button>Shop Now</button>
+        </div>
+        <div>
+            <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/category_img_02.jpg" alt="">
+            <span>Shoes</span>
+            <button>Shop Now</button>
+        </div>
+        <div>
+            <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/category_img_03.jpg" alt="">
+            <span>Accessories</span>
+            <button>Shop Now</button>
+        </div>
+    </div>
+
+    <div class="productSection">
+        <div class="productText">
+            <h1>Featured Product</h1>
+            <h3>Reprehenderit in voluptate velit esse cillum.
+            </h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum nostrum facilis aliquid saepe dolores
+                eveniet ab, velit quos porro error assumenda,</p>
+        </div>
+        <div class="cardsContainer">
+            <div class="card">
+                <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/feature_prod_01.jpg" alt="">
+                <div class="cardDetails">
+                    <div class="rating">
+                        <div>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <span>$100.00</span>
+                    </div>
+                    <div>
+                        <h3>Gym Weight</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate inventore eligendi,
+                            molestias
+                            animi suscipit minus facere, ratione quo dolores obcaecati!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/feature_prod_02.jpg" alt="">
+                <div class="cardDetails">
+                    <div class="rating">
+                        <div>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <span>$150.00</span>
+                    </div>
+                    <div>
+                        <h3>Cloud Nike Shoes</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate inventore eligendi,
+                            molestias
+                            animi suscipit minus facere, ratione quo dolores obcaecati!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://templatemo.com/templates/templatemo_559_zay_shop/assets/img/feature_prod_03.jpg" alt="">
+                <div class="cardDetails">
+                    <div class="rating">
+                        <div>
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <span>$200.00</span>
+                    </div>
+                    <div>
+                        <h3>Summer Addides Shoes</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate inventore eligendi,
+                            molestias
+                            animi suscipit minus facere, ratione quo dolores obcaecati!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footerContainer">
+            <div>
+                <h1 style="color: #36bd41;">SnapShop Shop</h1>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i>Sector-2, Ballabgarh, Faridabad</li>
+                    <li><i class="fa-solid fa-phone"></i>Contact: 123-456-7890</li>
+                    <li><i class="fa-solid fa-envelope"></i>Email: info@SnapShopshop.com</li>
+                </ul>
+            </div>
+            <div>
+                <h1>Products</h1>
+                <ul>
+                    <li>Luxury</li>
+                    <li>Sports Wear</li>
+                    <li>Men's Shoes</li>
+                    <li>Women's Shoes</li>
+                    <li>Popular Dress</li>
+                    <li>Gym Accessories</li>
+                    <li>Sport Shoes</li>
+                </ul>
+            </div>
+            <div>
+                <h1>Furthur Info</h1>
+                <ul>
+                    <li>Home</li>
+                    <li>About Us</li>
+                    <li>Shop Location</li>
+                    <li>FAQs</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footerSubscribe">
+            <div class="icons">
+                <span><i class="fa-brands fa-facebook"></i></span>
+                <span><i class="fa-brands fa-instagram"></i></span>
+                <span><i class="fa-brands fa-twitter"></i></span>
+                <span><i class="fa-brands fa-linkedin"></i></span>
+            </div>
+            <div class="subscribe">
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+
+    </footer>
+    <div style="background-color: rgb(30, 30, 30); padding: 10px 0px;">
+        <p style="text-align: center; padding: 10px 0px; font-size: 20px; color: white;">&copy; 2024 SnapShop Shop. All
+            rights reserved.</p>
+    </div>
+</body>
+
+</html>
