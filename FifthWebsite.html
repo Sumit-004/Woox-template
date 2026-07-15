@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Sora", sans-serif;
+            box-sizing: border-box;
+        }
+
+        .top-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 100px;
+            width: 100%;
+            background-color: #B18B5E;
+            color: white;
+            font-size: 14px;
+        }
+
+        /* Navbar */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 92px;
+            padding-left: 90px;
+            padding-right: 90px;
+            border-bottom: 1px solid rgb(180, 178, 178);
+        }
+
+        .logo-list {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            font-weight: 500;
+        }
+
+        .cart {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .cart i {
+            font-size: 26px;
+        }
+
+        .search-cart {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .search input {
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        .search span {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: #B18B5E;
+            height: 41.6px;
+            width: 41.6px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 16px;
+        }
+
+        .search {
+            position: relative;
+            padding: 10px 30px;
+            border-radius: 25px;
+            border: 1px solid rgb(180, 178, 178);
+        }
+
+        
+
+        @media (max-width:1100px) {
+
+            nav {
+                padding: 0 20px;
+            }
+
+            .logo-list {
+                gap: 20px;
+            }
+
+            nav ul {
+                gap: 12px;
+                font-size: 14px;
+            }
+
+            .search {
+                width: 180px;
+                padding: 8px 20px;
+            }
+
+            .search input {
+                width: 100px;
+                font-size: 14px;
+            }
+
+            .search span {
+                width: 36px;
+                height: 36px;
+            }
+
+            .cart {
+                gap: 10px;
+            }
+
+            .cart i {
+                font-size: 20px;
+            }
+        }
+
+
+        @media (max-width:768px) {
+
+            .top-section {
+                display: none;
+            }
+
+            nav {
+                padding-left: 25px;
+                padding-right: 25px;
+                height: 70px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .logo-list {
+                gap: 0;
+            }
+
+            .search {
+                display: none;
+            }
+
+            .cart {
+                gap: 15px;
+            }
+
+            .cart i {
+                font-size: 22px;
+            }
+
+        }
+
+        @media (max-width:600px) {
+
+            .top-section {
+                display: none;
+            }
+
+            nav {
+                height: 60px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .search {
+                display: none;
+            }
+
+            .logo-list {
+                gap: 0;
+            }
+
+            .logo-list img {
+                width: 120px;
+            }
+
+            .cart {
+                gap: 12px;
+            }
+
+            .cart i {
+                font-size: 20px;
+            }
+
+        }
+
+
+        @media (max-width:400px) {
+
+            .top-section {
+                display: none;
+            }
+
+            nav {
+                height: 55px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .search {
+                display: none;
+            }
+
+            .logo-list {
+                gap: 0;
+            }
+
+            .logo-list img {
+                width: 100px;
+            }
+
+            .cart {
+                gap: 10px;
+            }
+
+            .cart i {
+                font-size: 18px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="top-section">
+        <div><i class="fa-solid fa-phone-volume"></i>9520410456</div>
+        <div>
+            <p>TAKE CARE OF YOUR HEALTH 25% OFF USE CODE "DOFIWOD56"</p>
+        </div>
+        <div>
+            <span>English</span>
+            <span>USD</span>
+            <span>Setting</span>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+
+    <nav>
+        <div class="logo-list">
+            <img src="https://gramentheme.com/html/addina/assets/imgs/furniture/logo/logo.svg" alt="">
+            <ul>
+                <li>Home</li>
+                <li>Shop</li>
+                <li>Pages</li>
+                <li>About</li>
+                <li>Blog</li>
+                <li>Contact</li>
+            </ul>
+        </div>
+        <div class="search-cart">
+            <div class="search">
+                <input type="text" placeholder="Search...">
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            </div>
+            <div class="cart">
+                <span><i class="fa-regular fa-heart"></i></span>
+                <span><i class="fa-solid fa-bag-shopping"></i></span>
+                <span><i class="fa-solid fa-bars-staggered"></i></span>
+            </div>
+        </div>
+    </nav>
+</body>
+
+</html>

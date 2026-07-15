@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+
+        }
+
+        .mainheading {
+            text-align: center;
+            margin: 15px;
+        }
+
+        h2 {
+            margin-top: 25px;
+            color: rgb(47, 47, 183);
+        }
+
+        fieldset {
+            margin: 50px 400px;
+            padding: 30px;
+            background-color: burlywood;
+            border-radius: 20px;
+        }
+
+        .info1 {
+            float: left;
+        }
+
+        .info2 {
+            float: right;
+        }
+
+        .radio {
+            margin: 5px;
+        }
+
+        label {
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        input {
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <fieldset>
+        <img src="C:\Users\91952\Downloads\business-logo-template-minimal-branding-design-vector_53876-136229.avif"
+            width="90px" style="margin-left: 270px;">
+        <h1 class="mainheading">SERVICE REQUESTING FORM</h1>
+        <form>
+            <h2>Customer Information:</h2><br>
+            <div class="info1">
+                <label>Customer Name:</label>
+                <input type="text" style="margin-left: 20px;"><br>
+                <label>Customer Number:</label>
+                <input type="number" style="margin-left: 5px;">
+            </div>
+            <div class="info2">
+                <label>Home Address:</label>
+                <input type="text" style="margin-left: 3px;"><br>
+                <label>E-mail Address:</label>
+                <input type="email">
+            </div><br><br>
+            <h2>Service Request Details:</h2><br>
+            <label>Requested:</label><br><br>
+            <input type="radio" name="request" class="radio">Repair
+            <input type="radio" name="request" class="radio">Maintenance
+            <input type="radio" name="request" class="radio">Installation
+            <input type="radio" name="request" class="radio">Other <br><br>
+
+            <label>Description of Service Requested:</label>
+            <input type="text" size="54" style="float: right;"><br><br>
+            <label>Date and Time Requested:</label>
+            <input type="date" style="width: 293px; margin-left: 50px; float: right;"><br><br>
+            <label>Urgency Level:</label><br><br>
+            <input type="radio" name="urgent" class="radio">Low
+            <input type="radio" name="urgent" class="radio">Medium
+            <input type="radio" name="urgent" class="radio">High
+            <input type="radio" name="urgent" class="radio">Emergency <br>
+            <h2>Approval:</h2><br>
+            <div style="float: left;">
+                <label>Applicant Name:</label><br><br>
+                <input type="text" size="50">
+            </div>
+
+            <div style="float: right;">
+                <label>Request Submission Date:</label><br><br>
+                <input type="date" style="width: 293px;">
+            </div><br><br><br>
+            <h2>Service Personnel:</h2><br>
+            <div style="float: left;">
+                <label>Completed by:</label>
+                <input type="text" style="margin-left: 3px;"><br>
+                <label>Approved by:</label>
+                <input type="text" style="margin-left: 12px;">
+            </div>
+            <div style="float: right;">
+                <label>Date:</label>
+                <input type="date"><br>
+                <label>Date:</label>
+                <input type="date">
+            </div>
+        </form>
+    </fieldset>
+</body>
+
+</html>

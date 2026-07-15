@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- <link href="C:\Users\91952\Desktop\Ducat Classes\Tasks\landing.css" rel="stylesheet"> -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: "IBM Plex Serif", serif;
+            box-sizing: border-box;
+        }
+
+
+        nav {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            border-bottom: 1px solid rgb(180, 178, 178);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .logo div {
+            height: 35px;
+            width: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #FF8D6D;
+            color: black;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        ul {
+            display: none;
+            list-style: none;
+            gap: 30px;
+            font-weight: 500;
+        }
+
+        .demo {
+            display: none;
+            background-color: #FF8D6D;
+            color: black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .demo-button {
+            background-color: #FF8D6D;
+            color: black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .tour-button {
+            border: 1px solid black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+        }
+
+        .menu {
+            border: rgb(165, 161, 161) 1px solid;
+            font-size: 15px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 50px;
+            gap: 30px;
+        }
+
+        .image-area {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .image-area img {
+            width: 360px;
+        }
+
+        .text-area {
+            width: 100%;
+            gap: 20px;
+        }
+
+        .text-area h1 {
+            font-size: 35px;
+            font-weight: 300;
+        }
+
+        .text-area p {
+            font-size: 17px;
+            color: rgb(105, 105, 105);
+        }
+
+        .demo-buttons {
+            display: flex;
+            margin-top: 30px;
+            gap: 15px;
+        }
+
+        .demo-button,
+        .tour-button {
+            text-align: center;
+            font-size: 14px;
+            padding: 10px 12px;
+        }
+
+        /* Trusted By */
+
+        .trusted-by {
+            background-color: #F1F3F3;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            gap: 25px;
+        }
+
+        .trust-logos {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .brand-logo img {
+            width: 140px;
+        }
+
+        .clinical-text{
+            padding: 28px 15px;
+            text-align: center;
+        }
+
+        .clinical-text h2{
+            font-size: 28px;
+            font-weight: 300;
+        }
+
+        .clinical-text p{
+            margin-top: 10px;
+            font-size: 16px;
+            color: rgb(105, 105, 105);
+        }
+
+        @media (min-width: 576px) {}
+
+        /* Tablets */
+        @media (min-width: 768px) {
+            .menu {
+                display: none;
+            }
+
+            nav {
+                padding: 15px 50px;
+                border-bottom: 1px solid rgb(180, 178, 178);
+            }
+
+            ul {
+                display: flex;
+                list-style: none;
+                gap: 20px;
+                font-weight: 500;
+            }
+
+            .demo {
+                display: block;
+                font-size: 13px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+            .demo-button {
+                font-size: 16px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+            /* Trusted by */
+
+           .trust-logos {
+            display: flex;
+            flex-direction: row;
+            gap: 25px;
+        }
+
+        }
+
+        /* Small Laptops */
+        @media (min-width: 992px) {
+            .menu {
+                display: none;
+            }
+
+            nav {
+                padding: 15px 80px;
+                border-bottom: 1px solid rgb(180, 178, 178);
+            }
+
+            ul {
+                display: flex;
+                list-style: none;
+                gap: 30px;
+                font-weight: 500;
+            }
+
+            .demo {
+                display: block;
+                background-color: #FF8D6D;
+                color: black;
+                font-size: 16px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+            .demo-button {
+                background-color: #FF8D6D;
+                color: black;
+                font-size: 16px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+            /* Hero Section */
+
+            .hero-section {
+                display: flex;
+                flex-direction: row;
+                width: 100%;
+                align-items: center;
+                padding: 30px 100px;
+                gap: 30px;
+            }
+
+            .image-area {
+                display: flex;
+                justify-content: center;
+                width: 50%;
+            }
+
+            .image-area img {
+                width: 350px;
+            }
+
+            .text-area {
+                width: 50%;
+                gap: 20px;
+            }
+
+            .text-area h1 {
+                font-size: 38px;
+                font-weight: 300;
+            }
+
+            .text-area p {
+                font-size: 20px;
+                color: rgb(105, 105, 105);
+            }
+
+            .demo-buttons {
+                display: flex;
+                margin-top: 30px;
+                gap: 15px;
+            }
+
+            .demo-button,
+            .tour-button {
+                /* width: 100%; */
+                text-align: center;
+                padding: 14px;
+            }
+
+            /* Trusted by */
+
+            .trusted-by {
+                background-color: #F1F3F3;
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: center;
+                text-align: center;
+                padding: 40px 80px;
+                gap: 25px;
+            }
+
+            .trust-logos {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 25px;
+            }
+
+            .trust-text {
+                text-align: start;
+            }
+
+            .brand-logo img {
+                width: 140px;
+            }
+        }
+
+        /* Desktops */
+        @media (min-width: 1245px) {
+            .menu {
+                display: none;
+            }
+
+            nav {
+                padding: 15px 100px;
+                border-bottom: 1px solid rgb(180, 178, 178);
+            }
+
+            ul {
+                display: flex;
+                list-style: none;
+                gap: 30px;
+                font-weight: 500;
+            }
+
+            .demo {
+                display: block;
+                background-color: #FF8D6D;
+                color: black;
+                font-size: 16px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+            .demo-button {
+                background-color: #FF8D6D;
+                color: black;
+                font-size: 16px;
+                padding: 12px 20px;
+                border-radius: 25px;
+                cursor: pointer;
+            }
+
+
+            .hero-section {
+                display: flex;
+                flex-direction: row;
+                width: 100%;
+                align-items: center;
+                padding: 30px 100px;
+                gap: 30px;
+            }
+
+            .image-area {
+                display: flex;
+                justify-content: center;
+                width: 50%;
+            }
+
+            .image-area img {
+                width: 350px;
+            }
+
+            .text-area {
+                width: 50%;
+                gap: 20px;
+            }
+
+            .text-area h1 {
+                font-size: 38px;
+                font-weight: 300;
+            }
+
+            .text-area p {
+                font-size: 20px;
+                color: rgb(105, 105, 105);
+            }
+
+            .demo-buttons {
+                display: flex;
+                margin-top: 30px;
+                gap: 15px;
+            }
+
+            .demo-button,
+            .tour-button {
+                text-align: center;
+                padding: 16px;
+            }
+
+            /* Trusted by */
+
+            .trusted-by {
+                background-color: #F1F3F3;
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: center;
+                text-align: center;
+                padding: 40px 80px;
+                gap: 25px;
+            }
+
+            .trust-text {
+                text-align: start;
+            }
+
+            .brand-logo img {
+                width: 140px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <div>M</div>MediCloud
+        </div>
+        <ul>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>How It Work</li>
+            <li>Faq</li>
+            <li>Contact</li>
+        </ul>
+        <span class="demo">Get a Demo</span>
+        <span class="menu"><i class="fa-solid fa-bars"></i></span>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero-section">
+        <div class="text-area">
+            <h1>Run Your Virtual Clinic Effortlessly</h1>
+            <p>All-in-one telehealth platform designed for modern practices. Manage patients, clinical notes, and secure
+                HD video consultations in one unified workspace.</p>
+            <div class="demo-buttons">
+                <span class="demo-button">Get a Demo</span>
+                <span class="tour-button">Take a Quick tour</span>
+            </div>
+        </div>
+        <div class="image-area">
+            <img src="https://themewagon.github.io/medicloud/assets/images/dr-img.png" alt="">
+        </div>
+    </section>
+
+    <!-- Trusted BY -->
+
+    <section class="trusted-by">
+        <div class="trust-text">
+            <h2>Trusted by</h2>
+            <p>We safeguard your practice with full security and HIPAA compliance.</p>
+        </div>
+        <div class="trust-logos">
+            <div class="brand-logo">
+                <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='260'%20height='40'%20viewBox='0%200%20260%2040'%20fill='none'%20id='Logo'%3e%3cg%20id='logomark'%3e%3cpath%20d='M33.724%2036.5809C37.7426%2032.5622%2040.0003%2027.1118%2040.0003%2021.4286C40.0003%2015.7454%2037.7426%2010.2949%2033.724%206.27629C29.7054%202.25765%2024.2549%201.02188e-06%2018.5717%200C12.8885%20-1.02188e-06%207.43807%202.25764%203.41943%206.27628L10.4905%2013.3473C11.6063%2014.4631%2013.4081%2014.4074%2014.8276%2013.7181C15.9836%2013.1568%2017.2622%2012.8571%2018.5717%2012.8571C20.845%2012.8571%2023.0252%2013.7602%2024.6326%2015.3677C26.2401%2016.9751%2027.1431%2019.1553%2027.1431%2021.4286C27.1431%2022.7381%2026.8435%2024.0167%2026.2822%2025.1727C25.5929%2026.5922%2025.5372%2028.394%2026.6529%2029.5098L33.724%2036.5809Z'%20fill='%23297AFF'%3e%3c/path%3e%3cg%20id='monovar'%3e%3cpath%20d='M30%2040H19.5098C17.9943%2040%2016.5408%2039.398%2015.4692%2038.3263L1.67368%2024.5308C0.60204%2023.4592%200%2022.0057%200%2020.4902V10L30%2040Z'%20fill='%2334C2FF'%3e%3c/path%3e%3cpath%20d='M10.7143%2039.9999H4.28571C1.91878%2039.9999%200%2038.0812%200%2035.7142V29.2856L10.7143%2039.9999Z'%20fill='%2334C2FF'%3e%3c/path%3e%3c/g%3e%3c/g%3e%3cg%20id='logotype'%3e%3cpath%20d='M244.137%206.9292C252.577%206.9292%20259.448%2013.8007%20259.448%2022.2407V33.0708H251.979V22.2407C251.979%2019.1411%20250.112%2016.4522%20247.498%2015.1825V33.0708H240.029V22.2407C240.029%2019.1411%20238.161%2016.4522%20235.547%2015.1825V33.0708H228.078V6.9292H232.186C235.024%206.9292%20237.713%207.75079%20240.029%209.13256V6.9292H244.137Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M225.112%2022.2407C225.112%2028.2159%20220.219%2033.0708%20214.281%2033.0708C208.306%2033.0708%20203.451%2028.2159%20203.451%2022.2407V6.9292H210.92V22.2407C210.92%2024.108%20212.414%2025.6018%20214.281%2025.6018C216.111%2025.6018%20217.643%2024.108%20217.643%2022.2407V6.9292H225.112V22.2407Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M201.174%2024.6682C201.174%2029.2616%20197.439%2032.9961%20192.846%2032.9961H181.754V25.5271H192.846C193.294%2025.5271%20193.705%2025.1536%20193.705%2024.6682C193.705%2024.22%20193.294%2023.8466%20192.846%2023.8466H189.821C185.153%2023.8466%20181.381%2020.0747%20181.381%2015.4066C181.381%2010.7384%20185.153%206.9292%20189.821%206.9292H200.8V14.3982H189.821C189.261%2014.3982%20188.85%2014.8464%20188.85%2015.4066C188.85%2015.9294%20189.261%2016.3775%20189.821%2016.3775H192.846C197.439%2016.3775%20201.174%2020.112%20201.174%2024.6682Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M170.441%206.9292C175.67%206.9292%20179.964%2011.2239%20179.964%2016.4522C179.964%2021.7179%20175.67%2025.9752%20170.441%2025.9752H167.64V33.0708H160.171V6.9292H170.441ZM170.441%2018.5062C171.562%2018.5062%20172.495%2017.6099%20172.495%2016.4522C172.495%2015.3319%20171.562%2014.3982%20170.441%2014.3982H167.64V18.5062H170.441Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M156.809%2033.0708H149.34V6.9292H156.809V33.0708Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M147.046%2020C147.046%2027.2076%20141.145%2033.0708%20133.975%2033.0708C126.767%2033.0708%20120.904%2027.2076%20120.904%2020C120.904%2012.8297%20126.767%206.9292%20133.975%206.9292C141.145%206.9292%20147.046%2012.8297%20147.046%2020ZM139.577%2020C139.577%2016.9377%20137.037%2014.3982%20133.975%2014.3982C130.875%2014.3982%20128.373%2016.9377%20128.373%2020C128.373%2023.0997%20130.875%2025.6018%20133.975%2025.6018C137.037%2025.6018%20139.577%2023.0997%20139.577%2020Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M118.731%2018.3195V33.0708H109.394C102.187%2033.0708%2096.3235%2027.2076%2096.3235%2020C96.3235%2012.8297%20102.187%206.9292%20109.394%206.9292H118.731V14.3982H109.394C106.295%2014.3982%20103.793%2016.9377%20103.793%2020C103.793%2023.0997%20106.295%2025.6018%20109.394%2025.6018H111.262V18.3195H118.731Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M95.1128%2020C95.1128%2027.2076%2089.2122%2033.0708%2082.042%2033.0708C74.8343%2033.0708%2068.9712%2027.2076%2068.9712%2020C68.9712%2012.8297%2074.8343%206.9292%2082.042%206.9292C89.2122%206.9292%2095.1128%2012.8297%2095.1128%2020ZM87.6437%2020C87.6437%2016.9377%2085.1043%2014.3982%2082.042%2014.3982C78.9423%2014.3982%2076.4402%2016.9377%2076.4402%2020C76.4402%2023.0997%2078.9423%2025.6018%2082.042%2025.6018C85.1043%2025.6018%2087.6437%2023.0997%2087.6437%2020Z'%20fill='%230F2D5E'%3e%3c/path%3e%3cpath%20d='M68.2015%2025.6018V33.0708H58.8652C55.1307%2033.0708%2052.1431%2030.0832%2052.1431%2026.3487V6.9292H59.6121V25.6018H68.2015Z'%20fill='%230F2D5E'%3e%3c/path%3e%3c/g%3e%3c/svg%3e"
+                    alt="Trusted by">
+            </div>
+            <div class="brand-logo">
+                <img src="https://themewagon.github.io/medicloud/assets/images/client-logo/logo-2.svg" alt="">
+            </div>
+            <div class="brand-logo">
+                <img src="https://themewagon.github.io/medicloud/assets/images/client-logo/logo-3.svg" alt="">
+            </div>
+            <div class="brand-logo">
+                <img src="https://themewagon.github.io/medicloud/assets/images/client-logo/logo-4.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Clinical excellence -->
+
+    <div>
+        <div class="clinical-text">
+            <h2>Clinical Excellence Integrated</h2>
+            <p>Everything you need to provide top-tier care from anywhere in the world.</p>
+        </div>
+    </div>
+</body>
+
+</html>

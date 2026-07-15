@@ -1,0 +1,308 @@
+* {
+            margin: 0;
+            padding: 0;
+            font-family: "IBM Plex Serif", serif;
+            box-sizing: border-box;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 100px;
+            border-bottom: 1px solid rgb(180, 178, 178);
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .logo div {
+            height: 40px;
+            width: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #FF8D6D;
+            color: black;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            font-weight: 500;
+        }
+
+        .demo {
+            background-color: #FF8D6D;
+            color: black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .demo-button{
+            background-color: #FF8D6D;
+            color: black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .tour-button {
+            border: 1px solid black;
+            font-size: 16px;
+            padding: 12px 20px;
+            border-radius: 25px;
+        }
+
+        .menu {
+            display: none;
+            border: rgb(165, 161, 161) 1px solid;
+            font-size: 15px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Hero Section */
+
+        .hero-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 100px;
+        }
+
+        .text-area {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .text-area h1 {
+            font-size: 64px;
+            font-weight: 300;
+        }
+
+        .text-area p {
+            font-size: 20px;
+            color: rgb(105, 105, 105);
+        }
+
+        .text-area .demo-buttons {
+            font-size: 16px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .image-area {
+            display: flex;
+            justify-content: center;
+            width: 50%;
+        }
+
+        .image-area img {
+            width: 523px;
+        }
+
+        .trusted-by{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 50px 100px;
+        }
+
+        .brand-logo img{
+            width: 150px;
+        }
+
+        @media (max-width:400px) {
+            .logo {
+                font-size: 16px;
+            }
+
+            nav {
+                padding: 10px 20px;
+            }
+
+            ul {
+                display: none;
+            }
+
+            .demo {
+                display: none;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            .hero-section {
+                display: flex;
+                flex-direction: column;
+                padding: 10px 20px;
+            }
+
+            .text-area {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .text-area h1 {
+                font-size: 38px;
+                font-weight: 300;
+            }
+
+            .text-area p {
+                font-size: 20px;
+                color: rgb(105, 105, 105);
+            }
+
+            .text-area .demo-buttons {
+                font-size: 16px;
+                display: flex;
+                gap: 20px;
+            }
+
+            .image-area {
+                width: 100%;
+            }
+
+            .image-area img {
+                width: 360px;
+            }
+
+        }
+
+        @media (max-width:750px) {
+            .logo {
+                font-size: 16px;
+            }
+
+            nav {
+                padding: 10px 20px;
+            }
+
+            ul {
+                display: none;
+            }
+
+            .demo {
+                display: none;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            .hero-section {
+                display: flex;
+                flex-direction: column;
+                padding: 10px 20px;
+            }
+
+            .text-area {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .text-area h1 {
+                font-size: 38px;
+                font-weight: 300;
+            }
+
+            .text-area p {
+                font-size: 20px;
+                color: rgb(105, 105, 105);
+            }
+
+            .text-area .demo-buttons {
+                font-size: 16px;
+                display: flex;
+                gap: 20px;
+            }
+
+            .image-area {
+                width: 100%;
+            }
+
+            .image-area img {
+                width: 360px;
+            }
+
+        }
+
+        @media (max-width:1000px) {
+            .logo {
+                font-size: 16px;
+            }
+
+            nav {
+                padding: 10px 20px;
+            }
+
+            ul {
+                display: none;
+            }
+
+            .demo {
+                display: none;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            .hero-section {
+                display: flex;
+                flex-direction: column;
+                padding: 10px 20px;
+            }
+
+            .text-area {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .text-area h1 {
+                font-size: 38px;
+                font-weight: 300;
+            }
+
+            .text-area p {
+                font-size: 20px;
+                color: rgb(105, 105, 105);
+            }
+
+            .text-area .demo-buttons {
+                font-size: 16px;
+                display: flex;
+                gap: 20px;
+            }
+
+            .image-area {
+                width: 100%;
+            }
+
+            .image-area img {
+                width: 360px;
+            }
+
+        }

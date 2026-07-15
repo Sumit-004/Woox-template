@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .tophead {
+            background-color: rgb(50, 49, 49);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tophead img {
+            width: 115px;
+        }
+
+        .tophead button {
+            padding: 8px 10px;
+            border-radius: 5px;
+            color: white;
+            border: none;
+            background-color: rgb(16, 115, 16);
+        }
+
+        /* Navbar */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 50px;
+
+        }
+
+        .logo img {
+            width: 80px;
+        }
+
+        ul {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        li {
+            padding: 10px;
+        }
+
+        .cart {
+            display: flex;
+            gap: 50px;
+        }
+
+        .our-project {
+            background-color: #dbbf1c;
+            color: black;
+            font-size: 16px;
+            padding: 13px 84px;
+            border-radius: 5px;
+            transition: all 1s linear;
+        }
+
+        .our-project:hover{
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+
+        .get-quote {
+            /* background-color: #dbbf1c; */
+            color: black;
+            font-size: 16px;
+            padding: 13px 84px;
+            border-radius: 5px;
+            transition: all 1s linear;
+        }
+
+        .get-quote:hover {
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+
+        .hero-section {
+            width: 100%;
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            background-image: url("bow-bridge-central-park-new-york-city.jpg");
+            background-size: cover;
+            background-position: center;
+            animation: hero-background 10s ease infinite;
+        }
+
+        @keyframes hero-background {
+
+            0% {
+                background-image: url("bow-bridge-central-park-new-york-city.jpg");
+            }
+
+            25% {
+                background-image: url("beautiful-girl-standing-boat-looking-mountains-ratchaprapha-dam-khao-sok-national-park-surat-thani-province-thailand.jpg");
+            }
+
+            50% {
+                background-image: url("female-tourists-who-are-taking-photos-atmosphere.jpg");
+            }
+
+            75% {
+                background-image: url("nature-outdoor-park-street-road-footpath.jpg");
+            }
+
+            100% {
+                background-image: url("rear-view-man-taking-photo-his-friend-sitting-rock-with-mobile-phone.jpg");
+            }
+
+        }
+
+        /* Cards */
+
+        .cards-section{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 30px;
+            margin: 50px;
+        }
+
+        .card {
+            width: 500px;
+            height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: start;
+            padding: 20px;
+            border: 1px black solid;
+            border-radius: 30px;
+            transition: all 0.5s linear;
+        }
+
+        .card:hover{
+            transform: scale(0.9);
+        }
+
+        .card-img img{
+            width: 100%;
+            height: 300px;
+            border-radius: 30px;
+        }
+
+        /* .card h3{
+            margin-top: 20px;
+        }
+
+        .desc{
+            margin-top: 20px;
+        } */
+
+        .continue-button {
+            /* display: inline; */
+            background-color: #ebcd1e;
+            color: black;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-size: 16px;
+            border: none;
+            /* margin-top: 20px; */
+            transition: all 0.5s linear;
+            width: auto;
+        }
+
+        .continue-button:hover {
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="tophead">
+        <img src="https://public-assets.envato-static.com/assets/logos/envato_market-dde916a48af7413e54aa058fe7ae6856752fca799da4bec355f00aea904bfa19.svg"
+            alt="">
+        <button>Buy Now</button>
+    </div>
+
+    <nav>
+        <div class="logo">
+            <img src="https://img.magnific.com/premium-vector/distress-basic-geometric-shape-design-noise-dispersion-triangle-logo-spray-effect_705778-16.jpg?w=740"
+                alt="">
+        </div>
+        <ul>
+            <li>HOME</li>
+            <li>PROJECTS</li>
+            <li>SERVICES</li>
+            <li>ABOUT</li>
+            <li>BLOG</li>
+            <li>SHOP</li>
+            <li>PAGES</li>
+            <li>CONTACT US</li>
+        </ul>
+        <div class="cart">
+            <span><i class="fa-solid fa-bag-shopping"></i></span>
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <span class="our-project">OUR PROJECTS</span>
+        <span class="get-quote">GET A QUOTE</span>
+    </section>
+
+
+    <div class="cards-section">
+        <div class="card">
+            <div class="card-img">
+                <img src="african-american-student-walking-park.jpg" alt="">
+            </div>
+            <h3>15 Notable products at ARC Interior Design Contest</h3>
+            <p class="desc">Morbi vehicula a nibh in commodo. Aliquam quis dolor eget lectus pulvinar eu rhoncus ligula. Ut leo
+                mauris, molestie imperdiet consequat in, varius ac sapien.</p>
+            <button class="continue-button">CONTINUE READING...</button>
+        </div>
+
+        <div class="card">
+            <div class="card-img">
+                <img src="sunny-lifestyle-image-pretty-brunette-girl-red-casual-pullover-skirt-making-pictures-by-photo-camera-sunny-park-walking-city-garden-looking-sightseens.jpg" alt="">
+            </div>
+            <h3>2016 interior Design Trends</h3>
+            <p class="desc">Morbi vehicula a nibh in commodo. Aliquam quis dolor eget lectus pulvinar eu rhoncus ligula. Ut leo
+                mauris, molestie imperdiet consequat in, varius ac sapien.</p>
+            <button class="continue-button">CONTINUE READING...</button>
+        </div>
+    </div>
+</body>
+
+</html>

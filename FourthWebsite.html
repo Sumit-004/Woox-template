@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <title>Foody</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .logo {
+            color: green;
+            font-family: "Lora", serif;
+            font-size: 20px;
+
+        }
+
+        .logo span {
+            color: red;
+        }
+
+        nav {
+            padding: 15px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            z-index: 1;
+            width: 90%;
+            background-color: white;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: end;
+            gap: 50px;
+            list-style: none;
+            font-family: "Open Sans", sans-serif;
+        }
+
+        .navIcons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .heroSection {
+            position: relative;
+            width: 100%;
+            height: 700px;
+        }
+
+        .heroSection img {
+            width: 100%;
+            height: 700px;
+            object-fit: cover;
+        }
+
+        .heroText {
+            position: absolute;
+            top: 15%;
+            left: 10%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .heroText h1 {
+            font-size: 70px;
+            font-family: "Lora", serif;
+            font-weight: bold;
+            width: 600px;
+            /* height: 400px; */
+            padding: 10px 0px;
+        }
+
+        .heroButton {
+            display: flex;
+            gap: 30px;
+        }
+
+        .heroButton button {
+            width: 150px;
+            height: 50px;
+            font-size: 15px;
+            border-radius: 30px;
+        }
+
+        .heroButton .service {
+            border: none;
+            background-color: #e95a1d;
+            color: white;
+        }
+
+        .heroButton .product {
+            border: none;
+            background-color: #0fa00f;
+            color: white;
+        }
+
+        .about {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 160px;
+            gap: 50px;
+        }
+
+        .about img {
+            width: 550px;
+            height: 570px;
+        }
+
+        .aboutText h1 {
+            font-size: 50px;
+            font-family: "Lora", serif;
+        }
+
+        .aboutText button {
+            width: 150px;
+            height: 50px;
+            border-radius: 30px;
+            border: none;
+            font-size: 15px;
+            background-color: #0fa00f;
+            color: white;
+        }
+
+        .aboutText {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .aboutText p {
+            font-size: 15px;
+            font-family: "Open Sans", sans-serif;
+        }
+
+        .aboutText i {
+            color: #0fa00f;
+        }
+
+        .points {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 15px;
+        }
+
+        .featureHeading {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 10px 500px;
+        }
+
+        .featureHeading h1 {
+            font-size: 40px;
+            font-family: "Lora", serif;
+        }
+
+        .featureHeading p {
+            font-size: 15px;
+            font-family: "Open Sans", sans-serif;
+        }
+
+        .feature {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 50px 60px;
+        }
+
+        .featureCard {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 30px;
+            gap: 20px;
+            width: 350px;
+            border: 1px solid #0fa00f;
+        }
+
+        .featureCard button {
+            width: 150px;
+            height: 50px;
+            font-size: 15px;
+            border: none;
+            border: 2px solid #0fa00f;
+            color: #0fa00f;
+            border-radius: 30px;
+        }
+
+        .productHeading {
+            display: flex;
+            padding: 50px 100px;
+
+        }
+
+        .headingText {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .headingButton {
+            width: 50%;
+            display: flex;
+            justify-content: end;
+            align-items: end;
+            gap: 10px;
+        }
+
+        .headingButton button {
+            padding: 10px 20px;
+            border: #0fa00f solid 2px;
+            color: black;
+        }
+
+        .headingText h1 {
+            font-size: 50px;
+            font-family: "Lora", serif;
+        }
+
+        .headingText p {
+            font-size: 15px;
+            font-family: "Open Sans", sans-serif;
+        }
+
+        .productCard {
+            border: 1px solid #0fa00f;
+            width: 300px;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .productImg img {
+            width: 100%;
+
+        }
+
+        .productText {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 10px;
+            justify-content: center;
+            border-bottom: 1px solid #9e9d9d;
+        }
+
+        .productText .price {
+            display: flex;
+            justify-content: space-evenly;
+            width: 100%;
+        }
+
+        .productButton {
+            width: 100%;
+            padding: 8px 15px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .productButton div {
+            padding: 5px 10px;
+        }
+
+        .productButton .detail {
+            border-right: 1px solid #9e9d9d;
+        }
+
+        .productContainer{
+            padding: 50px 100px;
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .productImg{
+            position: relative;
+        }
+
+        .productImg .new{
+            font-family: "Open Sans", sans-serif;
+            font-size: 17px;
+            position: absolute;
+            background-color: #ea1313;
+            color: white;
+            padding: 5px 10px;
+            top: 10px;
+            right: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <h1>F<span>oo</span>dy</h1>
+        </div>
+        <div>
+            <ul>
+                <li>Home</li>
+                <li>About Us</li>
+                <li>Products</li>
+                <li>Pages</li>
+                <li>Contact Us</li>
+            </ul>
+        </div>
+        <div class="navIcons">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+
+    <div class="heroSection">
+        <img src="https://themewagon.github.io/foody2/img/carousel-1.jpg" alt="">
+        <div class="heroText">
+            <h1>Organic Food Is Good For Health</h1>
+            <div class="heroButton">
+                <button class="product">
+                    Products
+                </button>
+                <button class="service">
+                    Services
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- About -->
+
+    <div class="about">
+        <div>
+            <img src="https://themewagon.github.io/foody2/img/about.jpg" alt="">
+        </div>
+        <div class="aboutText">
+            <h1>Best Organic Fruits And Vegetables</h1>
+            <p class="para">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos.
+                Clita erat
+                ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+            <p class="points"><i class="fa-solid fa-check"></i>Tempor erat elitr rebum at clita</p>
+            <p class="points"><i class="fa-solid fa-check"></i>Aliqu diam amet diam et eop</p>
+            <p class="points"><i class="fa-solid fa-check"></i>Clita duo justo magna dolore erat amet</p>
+            <button>Read More</button>
+        </div>
+    </div>
+
+    <!-- Features -->
+
+    <div>
+        <div class="featureHeading">
+            <h1>Our Features</h1>
+            <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>
+        </div>
+        <div class="feature">
+            <div class="featureCard">
+                <img src="https://themewagon.github.io/foody2/img/icon-1.png" alt="">
+                <h1>Natural Process</h1>
+                <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed vero dolor duo.</p>
+                <button>Read More</button>
+            </div>
+            <div class="featureCard">
+                <img src="https://themewagon.github.io/foody2/img/icon-2.png" alt="">
+                <h1>Organic Products</h1>
+                <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed vero dolor duo.</p>
+                <button>Read More</button>
+            </div>
+            <div class="featureCard">
+                <img src="https://themewagon.github.io/foody2/img/icon-3.png" alt="">
+                <h1>Biologically Safe</h1>
+                <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed vero dolor duo.</p>
+                <button>Read More</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products -->
+
+    <div>
+        <div class="productHeading">
+            <div class="headingText">
+                <h1>Our Products</h1>
+                <p>Tempor ut dolore lorem kasd vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>
+            </div>
+            <div class="headingButton">
+                <button style="background-color: #0fa00f; color: white;">Vegetables</button>
+                <button>Fruits</button>
+                <button>Fresh</button>
+            </div>
+        </div>
+        <div class="productContainer">
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-1.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-2.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-3.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-4.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-5.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-6.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-7.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+
+            <div class="productCard">
+                <div class="productImg">
+                    <img src="https://themewagon.github.io/foody2/img/product-8.jpg" alt="">
+                    <span class="new">New</span>
+                </div>
+                <div class="productText">
+                    <h2>Fresh Tomato</h2>
+                    <div class="price">
+                        <span>$19.00</span><span>$29.00</span>
+                    </div>
+                </div>
+                <div class="productButton">
+                    <div class="detail">View Details</div>
+                    <div>Add To Cart</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
